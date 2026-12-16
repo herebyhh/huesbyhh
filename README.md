@@ -1,5 +1,13 @@
 # hues by hh
 
+<p align="center">
+  <img src="readme/home-1-red.jpg" width="24%" alt="Home page, reds and oranges">
+  <img src="readme/home-2-gold.jpg" width="24%" alt="Home page, golds and greens">
+  <img src="readme/home-3-teal.jpg" width="24%" alt="Home page, teals">
+  <img src="readme/home-4-blue.jpg" width="24%" alt="Home page, blues">
+</p>
+<p align="center"><sub>The home page. Every visit opens on a different slice of the color wheel, drawn at random.</sub></p>
+
 A static portfolio site: plain HTML, CSS and JavaScript, no build step. It runs as-is on GitHub Pages.
 
 ## What's where
@@ -9,6 +17,7 @@ A static portfolio site: plain HTML, CSS and JavaScript, no build step. It runs 
 | `index.html` | The page shell: header, footer, artwork viewer |
 | `images/` | **Every image on the site**, in one folder, as WebP (a small `-900` copy plus a full-size copy) |
 | `images.csv` | **The source of truth for images and videos.** One row each: `id`, `type`, `title`, `year`, `date`, `project`, `home_grid`, `src`, `src_small`, `src_thumb`, `width`, `height`, `color`, `hue` |
+| `readme/` | The screenshots above. Not used by the site |
 | `data.js` | Page content: projects, years, intro text. Refers to images **by id only** |
 | `app.js` | Loads `images.csv`, then renders pages from `data.js` (hash routes like `#hawaii-horizons`) |
 | `styles.css` | The whole look |
