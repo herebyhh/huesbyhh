@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hues by hh</title>
+<meta name="claude:search" content="A portfolio website for an artist's digital paintings and illustrations. Visitors browse project galleries, personal collections, and open any artwork in a full-screen viewer. Airy, minimal layout on a white ground that lets the paintings carry the color, with reference photos shown small beside the paintings they inspired. An art portfolio, gallery site or artist homepage.">
+<meta name="description" content="Digital paintings and illustration by hh: campus scenes, skies and seas, sanctuaries, stage projections and concept art.">
+<meta property="og:title" content="hues by hh">
+<meta property="og:description" content="Digital paintings and illustration by hh.">
+<meta property="og:image" content="images/personal-2016-2019-08-connection-in-blue-720.webp">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:wght@300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="top">
+  <a class="mark" href="#" aria-label="hues by hh, home"><img class="mark-hh" src="images/logo-mark.png" alt="" width="240" height="220"><span class="mark-word">hues by hh</span></a>
+  <nav aria-label="Main">
+    <a href="#projects" data-nav="projects">Projects</a>
+    <a href="#personal" data-nav="personal">Personal</a>
+    <a class="ext" href="https://www.redbubble.com/people/helenhestudio/shop?asc=u" target="_blank" rel="noopener">Print store</a>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1">
+  <p class="loading">Loading the studio…</p>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <ul>
+      <li><a href="https://www.instagram.com/huesbyhh" target="_blank" rel="noopener">Instagram · @huesbyhh</a></li>
+      <li><a href="https://www.redbubble.com/people/helenhestudio/shop?asc=u" target="_blank" rel="noopener">Print store</a></li>
+    </ul>
+    <p class="fine">© <span id="yr">2026</span> hh. All artwork by hh unless noted.</p>
+  </div>
+</footer>
+
+<dialog id="lb" aria-label="Artwork viewer">
+  <figure class="lb-fig">
+    <img id="lb-img" alt="">
+    <figcaption><span id="lb-cap"></span><a id="lb-proj" href="#" hidden></a><span id="lb-n"></span></figcaption>
+  </figure>
+  <button class="lb-btn lb-x" id="lb-x" aria-label="Close">Close</button>
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous image">←</button>
+  <button class="lb-btn lb-next" id="lb-next" aria-label="Next image">→</button>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
