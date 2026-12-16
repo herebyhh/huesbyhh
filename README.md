@@ -1,10 +1,12 @@
 # hues by hh
 
 <p align="center">
-  <img src="readme/home-1-red.jpg" width="24%" alt="Home page, reds and oranges">
-  <img src="readme/home-2-gold.jpg" width="24%" alt="Home page, golds and greens">
-  <img src="readme/home-3-teal.jpg" width="24%" alt="Home page, teals">
-  <img src="readme/home-4-blue.jpg" width="24%" alt="Home page, blues">
+  <img src="readme/home-1-red.jpg" width="49%" alt="Home page, reds and oranges">
+  <img src="readme/home-2-gold.jpg" width="49%" alt="Home page, golds and greens">
+</p>
+<p align="center">
+  <img src="readme/home-3-teal.jpg" width="49%" alt="Home page, teals">
+  <img src="readme/home-4-blue.jpg" width="49%" alt="Home page, blues">
 </p>
 <p align="center"><sub>The home page. Every visit opens on a different slice of the color wheel, drawn at random.</sub></p>
 
