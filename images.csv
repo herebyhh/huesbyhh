@@ -139,8 +139,9 @@ travellers-tranquility-04-image,REF_IMG,"Santuário Dom Bosco - Brasília, Brazi
 travellers-tranquility-05-sainte-chapelle-paris-france,ART,"Sainte-Chapelle - Paris, France",2024,,travellers-tranquility,yes,images/travellers-tranquility-05-sainte-chapelle-paris-france-720.webp,images/travellers-tranquility-05-sainte-chapelle-paris-france-720.webp,images/travellers-tranquility-05-sainte-chapelle-paris-france-thumb.webp,720,864,#260e07,4
 travellers-tranquility-06-image,REF_IMG,"Sainte-Chapelle - Paris, France, reference photo",2022,04/26/2022,travellers-tranquility,no,images/travellers-tranquility-06-image-672.webp,images/travellers-tranquility-06-image-672.webp,,672,896,#180a09,
 travellers-tranquility-cover,ART,Traveller’s Tranquility (cover),2024,,travellers-tranquility,no,images/travellers-tranquility-cover-719.webp,images/travellers-tranquility-cover-719.webp,images/travellers-tranquility-cover-thumb.webp,719,562,#010854,224
-apple-touch-icon,LOGO,Home screen icon,,,site,no,images/apple-touch-icon.png,,,180,180,#141414,
-favicon,LOGO,Favicon,,,site,no,images/favicon.png,,,64,64,#141414,
+apple-touch-icon,LOGO,Home screen icon,,,site,no,images/apple-touch-icon.png,,,180,180,#000000,
+favicon,LOGO,Favicon,,,site,no,images/favicon.png,,,64,64,#000000,
+favicon-512,LOGO,"Favicon, full size",,,site,no,images/favicon-512.png,,,512,512,#000000,
 logo-mark,LOGO,Logo mark,,,site,no,images/logo-mark.png,,,240,220,#141414,
 hawaii-horizons-12-image,ART,,2024,,hawaii-horizons,yes,images/hawaii-horizons-12-image-2000.webp,images/hawaii-horizons-12-image-900.webp,images/hawaii-horizons-12-image-thumb.webp,3000,3600,#829bd0,223
 hawaii-horizons-13-image,REF_IMG,Reference photo,2024,03/2024,hawaii-horizons,no,images/hawaii-horizons-13-image-2000.webp,images/hawaii-horizons-13-image-900.webp,,3024,4032,#b6cae8,
