@@ -1,5 +1,8 @@
 # hues by hh
 
+<p align="center"><img src="readme/banner.jpg" width="100%" alt="Every artwork on the site, sorted by hue"></p>
+<p align="center"><sub>All 80 pieces, sorted by hue.</sub></p>
+
 <p align="center">
   <img src="readme/home-1-red.jpg" width="49%" alt="Home page, reds and oranges">
   <img src="readme/home-2-gold.jpg" width="49%" alt="Home page, golds and greens">
@@ -11,7 +14,7 @@
 <p align="center"><sub>The home page. Every visit opens on a different slice of the color wheel, drawn at random.</sub></p>
 
 <p align="center"><img src="readme/devices.jpg" width="100%" alt="The home page on a laptop, a tablet and a phone"></p>
-<p align="center"><sub>Same page, three screens. The grid re-packs its columns to fit whatever it lands on.</sub></p>
+<p align="center"><sub>Same page, three screens, drawn to scale. The grid re-packs its columns to fit whatever it lands on, and always fits on one screen.</sub></p>
 
 ## The color bar
 
