@@ -10,6 +10,40 @@
 </p>
 <p align="center"><sub>The home page. Every visit opens on a different slice of the color wheel, drawn at random.</sub></p>
 
+<p align="center"><img src="readme/devices.jpg" width="100%" alt="The home page on a laptop, a tablet and a phone"></p>
+<p align="center"><sub>Same page, three screens. The grid re-packs its columns to fit whatever it lands on.</sub></p>
+
+## The color bar
+
+<p align="center"><img src="readme/huebar-all.png" width="100%" alt="Color bar with every hue selected"></p>
+<p align="center"><sub>All colors.</sub></p>
+<p align="center"><img src="readme/huebar-subset.png" width="100%" alt="Color bar with a slice of blues selected"></p>
+<p align="center"><sub>A slice. Ticks outside it fade back, and the grid shows only what's inside.</sub></p>
+
+> **The Color Bar**<br>
+> *Hue data, JavaScript, CSS. 2026.*
+>
+> There is no rainbow here. Each tick is one painting, placed at that painting's strongest color and drawn in it. The gaps are real: this collection leans warm and blue, and has very little green. Drag either handle, or slide the band, and the grid follows.
+
+How it's made, in two steps:
+
+```python
+# tools/add_images.py: every new image gets one number, its strongest hue (0 to 359)
+hsv = im.resize((80, 80)).convert("HSV")
+bins = [0] * 36                                 # the color wheel in 36 slices of 10°
+for h, s, v in hsv.getdata():
+    if v > 30:                                  # skip near-black pixels
+        bins[h * 36 // 256] += s / 255 * v / 255  # vivid, bright pixels count most
+# the winning slice, refined to a weighted average, goes in images.csv as `hue`
+```
+
+```js
+// app.js: one 2px tick per artwork, at its hue, in its hue (muted so it stays quiet)
+tickBox.innerHTML = all.map(r =>
+  `<i style="left:${r.hue / 360 * 100}%; --k:hsl(${r.hue} 46% 56%)"></i>`
+).join('');
+```
+
 A static portfolio site: plain HTML, CSS and JavaScript, no build step. It runs as-is on GitHub Pages.
 
 ## What's where
@@ -19,7 +53,7 @@ A static portfolio site: plain HTML, CSS and JavaScript, no build step. It runs 
 | `index.html` | The page shell: header, footer, artwork viewer |
 | `images/` | **Every image on the site**, in one folder, as WebP (a small `-900` copy plus a full-size copy) |
 | `images.csv` | **The source of truth for images and videos.** One row each: `id`, `type`, `title`, `year`, `date`, `project`, `home_grid`, `src`, `src_small`, `src_thumb`, `width`, `height`, `color`, `hue` |
-| `readme/` | The screenshots above. Not used by the site |
+| `readme/` | The images in this README. Not used by the site |
 | `data.js` | Page content: projects, years, intro text. Refers to images **by id only** |
 | `app.js` | Loads `images.csv`, then renders pages from `data.js` (hash routes like `#hawaii-horizons`) |
 | `styles.css` | The whole look |
